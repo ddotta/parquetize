@@ -108,6 +108,7 @@ to unzip your csv/txt file by hand (for example with
 ## Examples
 
 ``` r
+
 # Conversion from a local csv file to a single parquet file :
 
 csv_to_parquet(
@@ -116,9 +117,11 @@ csv_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a757be52c4.parquet
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c854789661f.parquet
 #> Writing data...
+
 #> Reading data...
+
 
 # Conversion from a local txt file to a single parquet file :
 
@@ -128,9 +131,11 @@ csv_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a77edcab10.parquet
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c854f397914.parquet
 #> Writing data...
+
 #> Reading data...
+
 
 # Conversion from a local csv file to a single parquet file and select only
 # few columns :
@@ -142,9 +147,11 @@ csv_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a7299613f3.parquet
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c8515e17d03.parquet
 #> Writing data...
+
 #> Reading data...
+
 
 # Conversion from a local csv file to a partitioned parquet file  :
 
@@ -156,9 +163,11 @@ csv_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet dataset under /tmp/Rtmp0XSNj6/file18a73380bd56.parquet
+#> ✔ Data are available in parquet dataset under /tmp/RtmpcFrCN0/file1c8576e39b4.parquet
 #> Writing data...
+
 #> Reading data...
+
 
 # Conversion from a URL and a zipped file (csv) :
 
@@ -169,9 +178,11 @@ csv_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a7549e3fa8.parquet
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c854496d01b.parquet
 #> Writing data...
+
 #> Reading data...
+
 
 if (FALSE) { # \dontrun{
 # Conversion from a URL and a zipped file (txt) :

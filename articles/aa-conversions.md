@@ -1,6 +1,7 @@
 # Convert huge input file to parquet
 
 ``` r
+
 library(parquetize)
 ```
 
@@ -21,11 +22,11 @@ computer and it can be limited if you work on remote servers.
 **[`table_to_parquet()`](../reference/table_to_parquet.md) offers this
 solution which answers a need expressed by parquetize users.**
 
-|                                                                                                                                                                                     |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|  |
+|----|
 | **The idea is to split the very large table into “chunks” based on memory consumption of input data or on the number of rows in the table in order to be able to simultaneously :** |
-| \- **read a chunk of the very large database**                                                                                                                                      |
-| \- **write this chunk in the floor file**                                                                                                                                           |
+| \- **read a chunk of the very large database** |
+| \- **write this chunk in the floor file** |
 
 Here are examples from the documentation using the iris table. There’s
 two ways to split output files :
@@ -44,6 +45,7 @@ In this example we get 2 parquet files of 89 lines called
 `iris1-89.parquet` and `iris90-150.parquet`
 
 ``` r
+
 table_to_parquet(
   path_to_file = system.file("examples", "iris.sas7bdat", package = "haven"),
   path_to_parquet = tempfile(),
@@ -51,17 +53,22 @@ table_to_parquet(
   encoding = "utf-8"
 )
 #> Reading data...
-#> Writing file1a5f7eaaa568-1-89.parquet...
+#> Writing file1e426f070b2b-1-40.parquet...
 #> Reading data...
-#> Writing file1a5f7eaaa568-90-150.parquet...
-#> ✔ Data are available in parquet dataset under /tmp/RtmpWhlGSs/file1a5f7eaaa568/
-#> Writing file1a5f7eaaa568-90-150.parquet...
+#> Writing file1e426f070b2b-41-80.parquet...
+#> Reading data...
+#> Writing file1e426f070b2b-81-120.parquet...
+#> Reading data...
+#> Writing file1e426f070b2b-121-150.parquet...
+#> ✔ Data are available in parquet dataset under /tmp/RtmpOagh39/file1e426f070b2b/
+#> Writing file1e426f070b2b-121-150.parquet...
 ```
 
 In real life, you should use a `max_memory` in the Gb range, for example
 with a SAS file of 50 000 000 lines and using `max_memory` of 5000 Mb :
 
 ``` r
+
   table_to_parquet(
   path_to_file = "myhugefile.sas7bdat",
   path_to_parquet = tempdir(),
@@ -83,6 +90,7 @@ get 3 parquet files of 50 lines called `iris1-50.parquet`,
 `iris51-100.parquet` and `iris101-151.parquet`
 
 ``` r
+
 table_to_parquet(
   path_to_file = system.file("examples", "iris.sas7bdat", package = "haven"),
   path_to_parquet = tempfile(),
@@ -96,6 +104,7 @@ API (for example with a SAS file of 50 000 000 lines and defining 25
 chunks of 2 000 000 rows each) :
 
 ``` r
+
 table_to_parquet(
   path_to_file = "myhugefile.sas7bdat",
   path_to_parquet = tempdir(),
@@ -119,6 +128,7 @@ Here’s an example without deleting initial files
 (`delete_initial_files`=FALSE) :
 
 ``` r
+
 rbind_parquet(
   folder = tempfile(),
   output_name = "myhugefile",

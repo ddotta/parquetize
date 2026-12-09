@@ -43,6 +43,7 @@ page](https://arrow.apache.org/docs/r/articles/data_types.html).
 ## Examples
 
 ``` r
+
 # check a parquet file
 check_parquet(parquetize_example("iris.parquet"))
 #> ℹ checking: /home/runner/work/_temp/Library/parquetize/extdata/iris.parquet

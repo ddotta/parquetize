@@ -54,15 +54,18 @@ a dataset as return by arrow::open_dataset
 ## Examples
 
 ``` r
+
 write_parquet_at_once(iris, tempfile())
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a760ec3bf
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c853a2f28bb
 #> Writing data...
+
 
 write_parquet_at_once(iris, tempfile(), partition = "yes", partitioning = c("Species"))
 #> Writing data...
-#> ✔ Data are available in parquet dataset under /tmp/Rtmp0XSNj6/file18a7680a32cb
+#> ✔ Data are available in parquet dataset under /tmp/RtmpcFrCN0/file1c85763d4ae4
 #> Writing data...
+
 
 if (FALSE) { # \dontrun{
 write_parquet_at_once(iris, tempfile(), compression="gzip", compression_level = 5)

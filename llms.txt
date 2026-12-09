@@ -9,18 +9,21 @@ SAS, SPSS, Stata, rds, sqlite, JSON, ndJSON) to
 To install `parquetize` from CRAN :
 
 ``` r
+
 install.packages("parquetize")
 ```
 
 Or alternatively to install the development version from GitHub :
 
 ``` r
+
 remotes::install_github("ddotta/parquetize")
 ```
 
 Then to load it :
 
 ``` r
+
 library(parquetize)
 ```
 

@@ -9,15 +9,15 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/ddotta/parquetize/blob/v0.5.8/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/ddotta/parquetize/blob/main/DESCRIPTION)
 
-Dotta D, Chuche N (2025). *parquetize: Convert Files to Parquet Format*.
+Dotta D, Chuche N (2026). *parquetize: Convert Files to Parquet Format*.
 R package version 0.5.8, <https://ddotta.github.io/parquetize/>.
 
     @Manual{,
       title = {parquetize: Convert Files to Parquet Format},
       author = {Damien Dotta and Nicolas Chuche},
-      year = {2025},
+      year = {2026},
       note = {R package version 0.5.8},
       url = {https://ddotta.github.io/parquetize/},
     }

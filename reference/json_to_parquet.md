@@ -75,6 +75,7 @@ A parquet file, invisibly
 ## Examples
 
 ``` r
+
 # Conversion from a local json file to a single parquet file ::
 
 json_to_parquet(
@@ -83,9 +84,11 @@ json_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a760aff44e.parquet
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c85be7c8ad.parquet
 #> Writing data...
+
 #> Reading data...
+
 
 # Conversion from a local ndjson file to a partitioned parquet file  ::
 
@@ -96,7 +99,8 @@ json_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a720207fad.parquet
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c852ff0fe9d.parquet
 #> Writing data...
+
 #> Reading data...
 ```

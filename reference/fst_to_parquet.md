@@ -67,6 +67,7 @@ A parquet file, invisibly
 ## Examples
 
 ``` r
+
 # Conversion from a local fst file to a single parquet file ::
 
 fst_to_parquet(
@@ -75,9 +76,11 @@ fst_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a715289bee.parquet
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c856abb35ca.parquet
 #> Writing data...
+
 #> Reading data...
+
 
 # Conversion from a local fst file to a partitioned parquet file  ::
 
@@ -89,7 +92,8 @@ fst_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet dataset under /tmp/Rtmp0XSNj6/file18a77c8798ab.parquet
+#> ✔ Data are available in parquet dataset under /tmp/RtmpcFrCN0/file1c85eb67b74.parquet
 #> Writing data...
+
 #> Reading data...
 ```

@@ -67,6 +67,7 @@ A parquet file, invisibly
 ## Examples
 
 ``` r
+
 # Conversion from a local rds file to a single parquet file ::
 
 rds_to_parquet(
@@ -75,9 +76,11 @@ rds_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a75be908af.parquet
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c852e2c7bef.parquet
 #> Writing data...
+
 #> Reading data...
+
 
 # Conversion from a local rds file to a partitioned parquet file  ::
 
@@ -89,7 +92,8 @@ rds_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet dataset under /tmp/Rtmp0XSNj6/file18a7113395dc.parquet
+#> ✔ Data are available in parquet dataset under /tmp/RtmpcFrCN0/file1c852bf88c43.parquet
 #> Writing data...
+
 #> Reading data...
 ```

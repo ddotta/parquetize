@@ -33,6 +33,7 @@ the path to the usable (uncompressed) file, invisibly.
 ## Examples
 
 ``` r
+
 # 1. unzip a local zip file
 # 2. parquetize it
 
@@ -43,9 +44,11 @@ csv_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a7750b6a95.parquet
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c857f3a2a27.parquet
 #> Writing data...
+
 #> Reading data...
+
 
 # 1. download a remote file
 # 2. extract the file census2021-ts007-ctry.csv
@@ -61,9 +64,11 @@ csv_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a7fb29efe.parquet
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c8525537304.parquet
 #> Writing data...
+
 #> Reading data...
+
 
 # the file is local and not zipped so :
 # 1. parquetize it
@@ -75,7 +80,9 @@ csv_to_parquet(
 )
 #> Reading data...
 #> Writing data...
-#> ✔ Data are available in parquet file under /tmp/Rtmp0XSNj6/file18a76c5a4ff7.parquet
+#> ✔ Data are available in parquet file under /tmp/RtmpcFrCN0/file1c857fbdb845.parquet
 #> Writing data...
+
 #> Reading data...
+
 ```
